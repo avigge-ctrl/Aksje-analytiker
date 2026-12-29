@@ -44,7 +44,6 @@
   "SUP"
  ],
  "YAR.OL": [
-  "SUP",
   "WR_OB_NEAR"
  ],
  "TEL.OL": [
@@ -374,56 +373,57 @@
  "MONC.MI": [],
  "MMM": [],
  "ABT": [
-  "RES",
-  "SELL"
+  "RES"
  ],
  "ABBV": [],
  "ACN": [],
  "ALL": [
-  "RES",
-  "SUP"
+  "RES"
  ],
  "GOOGL": [
   "RES",
   "SELL"
  ],
- "GOOG": [
-  "WR_OB_NEAR"
- ],
+ "GOOG": [],
  "MO": [],
  "AMZN": [
   "RES",
   "SELL",
-  "WR_OB"
+  "WR_OB_NEAR"
  ],
  "AEP": [
-  "RES"
+  "RES",
+  "SELL"
  ],
  "AXP": [],
  "AIG": [
   "RES",
+  "SELL",
   "SUP"
  ],
  "AMGN": [],
  "AAPL": [
+  "RES",
   "SUP"
  ],
  "T": [
   "RES",
   "SELL",
   "SUP",
-  "WR_OB"
+  "WR_OB_NEAR"
  ],
  "BAC": [
-  "WR_OB"
+  "WR_OB_NEAR"
  ],
  "BK": [],
- "BAX": [],
+ "BAX": [
+  "SUP"
+ ],
  "BRK-A": [
   "WR_OB"
  ],
  "BRK-B": [
-  "WR_OB"
+  "WR_OB_NEAR"
  ],
  "BMY": [
   "RES",
@@ -433,37 +433,36 @@
   "RES"
  ],
  "CAT": [
-  "WR_OB"
+  "WR_OB_NEAR"
  ],
  "CVX": [
-  "SUP"
+  "WR_OB"
  ],
  "CSCO": [
-  "WR_OB"
+  "WR_OB_NEAR"
  ],
  "C": [
   "SUP"
  ],
  "KO": [],
  "CL": [
-  "RES"
+  "SUP"
  ],
  "CMCSA": [
   "RES",
   "SELL",
-  "SUP",
   "WR_OB_NEAR"
  ],
- "COP": [],
+ "COP": [
+  "WR_OB"
+ ],
  "COST": [],
  "CVS": [
   "SUP"
  ],
- "DVN": [
-  "WR_OB_NEAR"
- ],
+ "DVN": [],
  "DOW": [
-  "RES"
+  "SUP"
  ],
  "EBAY": [
   "BUY",
@@ -474,46 +473,40 @@
   "SUP"
  ],
  "EMR": [
-  "SUP"
+  "SUP",
+  "WR_OB"
  ],
  "ERIC": [
   "RES",
-  "SELL",
-  "WR_OB"
+  "SELL"
  ],
  "EXC": [
   "SUP"
  ],
  "FDX": [
-  "RES"
+  "RES",
+  "SELL",
+  "WR_OB"
  ],
  "F": [
   "RES",
-  "SELL",
-  "SUP",
-  "WR_OB"
+  "SELL"
  ],
  "GE": [
   "WR_OB"
  ],
- "GD": [
-  "WR_OB"
- ],
- "GM": [
-  "WR_OB_NEAR"
- ],
+ "GD": [],
+ "GM": [],
  "GILD": [
-  "RES"
+  "SUP"
  ],
  "GS": [],
  "HPE": [
-  "SUP",
-  "WR_OB"
+  "RES",
+  "SELL"
  ],
  "HD": [],
  "HON": [
-  "RES",
-  "SELL",
   "WR_OB_NEAR"
  ],
  "HPQ": [
@@ -529,15 +522,15 @@
  "LMT": [
   "RES",
   "SELL",
-  "SUP",
-  "WR_OB"
+  "SUP"
  ],
  "LOW": [
   "SUP"
  ],
  "MA": [
-  "SUP",
-  "WR_OB"
+  "RES",
+  "SELL",
+  "WR_OB_NEAR"
  ],
  "MCD": [
   "RES",
@@ -545,8 +538,8 @@
   "SUP"
  ],
  "MDT": [
-  "SUP",
-  "WR_OB_NEAR"
+  "RES",
+  "SUP"
  ],
  "MRK": [
   "SUP"
@@ -554,38 +547,33 @@
  "MET": [
   "RES"
  ],
- "MSFT": [
-  "SUP"
- ],
+ "MSFT": [],
  "MDLZ": [
-  "SUP"
+  "RES"
  ],
  "MS": [],
  "NKE": [],
- "NSC": [],
+ "NSC": [
+  "WR_OB"
+ ],
  "ORCL": [],
  "PYPL": [
   "RES"
  ],
- "PEP": [
-  "RES",
-  "SELL",
-  "WR_OB"
- ],
+ "PEP": [],
  "PFE": [
   "SUP"
  ],
  "PM": [
   "RES",
+  "SELL",
   "SUP"
  ],
  "PG": [],
  "QCOM": [
   "RES"
  ],
- "RTX": [
-  "WR_OB"
- ],
+ "RTX": [],
  "SLB": [
   "RES",
   "SUP"
@@ -594,16 +582,12 @@
   "RES"
  ],
  "SBUX": [
-  "RES"
+  "SUP"
  ],
- "TGT": [
-  "RES",
-  "WR_OS"
- ],
+ "TGT": [],
  "TXN": [
   "RES",
-  "SELL",
-  "SUP"
+  "SELL"
  ],
  "KHC": [
   "RES",
@@ -618,7 +602,7 @@
   "SUP"
  ],
  "VZ": [
-  "WR_OB"
+  "WR_OB_NEAR"
  ],
  "V": [
   "WR_OB"
@@ -626,9 +610,7 @@
  "WMT": [
   "RES"
  ],
- "DIS": [
-  "WR_OB"
- ],
+ "DIS": [],
  "WFC": [],
  "ALV": [
   "RES",
