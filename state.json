@@ -3,35 +3,32 @@
   "WR_OB"
  ],
  "GJF.OL": [
-  "WR_OB_NEAR"
- ],
- "AKRBP.OL": [],
- "AKSO.OL": [
-  "RES",
-  "SELL",
   "WR_OB"
  ],
- "STB.OL": [
+ "AKRBP.OL": [
   "RES",
-  "SELL",
+  "SELL"
+ ],
+ "AKSO.OL": [
+  "SUP",
+  "WR_OB_NEAR"
+ ],
+ "STB.OL": [
+  "SUP",
   "WR_OB"
  ],
  "TOM.OL": [
   "WR_OB_NEAR"
  ],
  "ENTRA.OL": [
-  "RES",
-  "SELL",
-  "WR_OB"
+  "RES"
  ],
  "LSG.OL": [
   "RES"
  ],
- "NHY.OL": [
-  "WR_OB_NEAR"
- ],
+ "NHY.OL": [],
  "AKER.OL": [
-  "RES"
+  "SUP"
  ],
  "ORK.OL": [
   "WR_OB_NEAR"
@@ -40,22 +37,18 @@
   "RES"
  ],
  "DNB.OL": [
-  "RES",
   "SUP"
  ],
- "YAR.OL": [
-  "WR_OB_NEAR"
- ],
+ "YAR.OL": [],
  "TEL.OL": [
-  "WR_OB"
+  "WR_OB_NEAR"
  ],
  "KOG.OL": [
   "SUP",
-  "WR_OB"
+  "WR_OB_NEAR"
  ],
  "KMAR.OL": [
-  "SUP",
-  "WR_OB_NEAR"
+  "SUP"
  ],
  "SB1NO.OL": [
   "RES"
@@ -68,7 +61,7 @@
   "SUP"
  ],
  "AFG.OL": [
-  "WR_OB"
+  "WR_OB_NEAR"
  ],
  "ATEA.OL": [
   "WR_OB"
@@ -80,9 +73,11 @@
  ],
  "NONG.OL": [
   "SUP",
-  "WR_OB"
+  "WR_OB_NEAR"
  ],
- "MING.OL": [],
+ "MING.OL": [
+  "RES"
+ ],
  "SBNOR.OL": [],
  "ALFA.ST": [
   "RES",
@@ -92,8 +87,7 @@
   "SUP"
  ],
  "ATCO-A.ST": [
-  "RES",
-  "SELL",
+  "SUP",
   "WR_OB"
  ],
  "ATCO-B.ST": [
@@ -104,14 +98,16 @@
   "RES"
  ],
  "EPI-B.ST": [
-  "SUP"
+  "RES"
  ],
- "ESSITY-B.ST": [],
+ "ESSITY-B.ST": [
+  "RES"
+ ],
  "GETI-B.ST": [
   "WR_OB"
  ],
  "HM-B.ST": [
-  "SUP"
+  "RES"
  ],
  "HEXA-B.ST": [],
  "HOLM-B.ST": [],
@@ -123,7 +119,7 @@
  ],
  "INDU-C.ST": [
   "SUP",
-  "WR_OB_NEAR"
+  "WR_OB"
  ],
  "INDT.ST": [],
  "INVE-B.ST": [
@@ -138,46 +134,40 @@
  ],
  "NIBE-B.ST": [],
  "SAND.ST": [
+  "RES",
+  "SELL",
   "SUP",
-  "WR_OB_NEAR"
+  "WR_OB"
  ],
  "SECU-B.ST": [
   "SUP"
  ],
  "SKA-B.ST": [
-  "WR_OB_NEAR"
+  "WR_OB"
  ],
  "SKF-B.ST": [
-  "RES",
-  "SELL",
-  "WR_OB_NEAR"
+  "SUP",
+  "WR_OB"
  ],
  "SCA-B.ST": [
   "RES"
  ],
  "TEL2-B.ST": [
-  "WR_OB_NEAR"
+  "SUP"
  ],
- "TELIA.ST": [
-  "WR_OB"
- ],
+ "TELIA.ST": [],
  "TREL-B.ST": [
-  "SUP",
-  "WR_OB_NEAR"
+  "WR_OB"
  ],
  "AAK.ST": [
-  "WR_OB"
+  "WR_OB_NEAR"
  ],
  "ADDT-B.ST": [
   "RES",
   "SELL"
  ],
- "AXFO.ST": [
-  "SUP"
- ],
- "BOL.ST": [
-  "SUP"
- ],
+ "AXFO.ST": [],
+ "BOL.ST": [],
  "SAAB-B.ST": [
   "WR_OB"
  ],
@@ -188,25 +178,19 @@
   "WR_OB"
  ],
  "SSAB-B.ST": [
-  "RES",
-  "SELL",
+  "SUP",
   "WR_OB"
  ],
  "SHB-A.ST": [
   "SUP"
  ],
  "SWEC-B.ST": [
-  "SUP",
   "WR_OB_NEAR"
  ],
- "SWED-A.ST": [
-  "SUP"
- ],
+ "SWED-A.ST": [],
  "THULE.ST": [
-  "RES",
-  "SELL",
   "SUP",
-  "WR_OB_NEAR"
+  "WR_OB"
  ],
  "VOLV-A.ST": [
   "SUP",
@@ -217,49 +201,49 @@
   "WR_OB_NEAR"
  ],
  "ELISA.HE": [
-  "WR_OB_NEAR"
+  "SUP"
  ],
  "KESKOB.HE": [
-  "WR_OB_NEAR"
+  "SUP"
  ],
- "KNEBV.HE": [
-  "RES"
- ],
+ "KNEBV.HE": [],
  "METSO.HE": [
   "RES",
   "SELL",
   "SUP",
-  "WR_OB_NEAR"
+  "WR_OB"
  ],
  "SAMPO.HE": [
-  "WR_OB_NEAR"
+  "WR_OB"
  ],
  "STERV.HE": [],
  "UPM.HE": [
   "RES"
  ],
  "VALMT.HE": [
-  "SUP"
+  "SUP",
+  "WR_OB"
  ],
  "WRT1V.HE": [
   "SUP",
   "WR_OB"
  ],
  "TIETO.HE": [
-  "RES"
+  "SUP",
+  "WR_OB"
  ],
- "CARL-B.CO": [
-  "RES"
- ],
+ "CARL-B.CO": [],
  "DSV.CO": [],
  "TRYG.CO": [],
  "MAERSK-A.CO": [
   "RES",
-  "SELL"
+  "SELL",
+  "SUP",
+  "WR_OB"
  ],
  "MAERSK-B.CO": [
-  "RES",
-  "SELL"
+  "SUP",
+  "WR_OB"
  ],
  "ALK-B.CO": [
   "SUP",
@@ -271,18 +255,20 @@
  "COLO-B.CO": [],
  "AMAG.VI": [],
  "EQNR.OL": [
-  "RES"
+  "SUP"
  ],
  "MOWI.OL": [],
  "ERIC-B.ST": [
-  "WR_OB"
+  "WR_OB_NEAR"
  ],
  "ELUX-B.ST": [
   "SUP"
  ],
- "EKTA-B.ST": [],
- "EQT.ST": [
+ "EKTA-B.ST": [
   "RES"
+ ],
+ "EQT.ST": [
+  "SUP"
  ],
  "HUSQ-B.ST": [],
  "HMS.ST": [
@@ -301,24 +287,23 @@
   "SUP"
  ],
  "LIFCO-B.ST": [
-  "SUP",
   "WR_OB"
  ],
  "LOOMIS.ST": [
-  "SUP",
-  "WR_OB_NEAR"
+  "WR_OB"
  ],
- "MTRS.ST": [],
- "MYCR.ST": [
+ "MTRS.ST": [
   "RES",
+  "SELL",
+  "WR_OB"
+ ],
+ "MYCR.ST": [
   "SUP"
  ],
  "PEAB-B.ST": [
   "WR_OB"
  ],
- "RATO-B.ST": [
-  "WR_OB"
- ],
+ "RATO-B.ST": [],
  "NOBA.ST": [],
  "DANSKE.CO": [],
  "DEMANT.CO": [
@@ -326,15 +311,25 @@
  ],
  "GMAB.CO": [],
  "GN.CO": [
+  "WR_OB_NEAR"
+ ],
+ "HLUN-B.CO": [
   "WR_OB"
  ],
- "HLUN-B.CO": [],
  "ISS.CO": [
-  "SUP"
+  "WR_OB"
  ],
- "JYSK.CO": [],
+ "JYSK.CO": [
+  "RES",
+  "SELL",
+  "WR_OB"
+ ],
  "NETC.CO": [],
- "NKT.CO": [],
+ "NKT.CO": [
+  "RES",
+  "SELL",
+  "WR_OB"
+ ],
  "NSIS-B.CO": [
   "WR_OB"
  ],
@@ -348,26 +343,23 @@
   "SUP"
  ],
  "HUH1V.HE": [
-  "RES"
+  "SUP"
  ],
  "KEMIRA.HE": [
-  "SUP",
-  "WR_OB_NEAR"
+  "SUP"
  ],
  "KCR.HE": [
-  "RES",
-  "SELL",
-  "WR_OB_NEAR"
+  "SUP",
+  "WR_OB"
  ],
  "MANTA.HE": [
-  "SUP"
+  "WR_OB"
  ],
  "NESTE.HE": [
   "SUP"
  ],
  "NDA-FI.HE": [],
  "LDO.MI": [
-  "SUP",
   "WR_OB"
  ],
  "MONC.MI": [],
@@ -457,9 +449,7 @@
   "WR_OB"
  ],
  "COST": [],
- "CVS": [
-  "SUP"
- ],
+ "CVS": [],
  "DVN": [],
  "DOW": [
   "SUP"
@@ -533,8 +523,6 @@
   "WR_OB_NEAR"
  ],
  "MCD": [
-  "RES",
-  "SELL",
   "SUP"
  ],
  "MDT": [
@@ -617,43 +605,39 @@
   "SUP"
  ],
  "ABBN.SW": [
-  "RES"
+  "RES",
+  "SELL",
+  "WR_OB_NEAR"
  ],
- "AZN.L": [
-  "RES"
- ],
+ "AZN.L": [],
  "DGE.L": [],
  "GSK.L": [
   "RES",
   "SUP"
  ],
  "HSBA.L": [
-  "SUP"
+  "RES"
  ],
  "ULVR.L": [
   "RES"
  ],
  "SAN.MC": [
   "RES",
-  "SELL",
-  "WR_OB_NEAR"
+  "SELL"
  ],
  "ALIV-SDB.ST": [],
- "HAFNI.OL": [
-  "SUP"
- ],
+ "HAFNI.OL": [],
  "SNI.OL": [
-  "RES"
+  "SUP",
+  "WR_OB_NEAR"
  ],
  "BAKKA.OL": [
-  "RES",
   "SUP"
  ],
  "VSURE.ST": [
-  "RES"
+  "RES",
+  "SUP"
  ],
  "LUMI.ST": [],
- "LUG.TO": [
-  "RES"
- ]
+ "LUG.TO": []
 }
