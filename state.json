@@ -327,8 +327,12 @@
   "WR_OB_NEAR"
  ],
  "MONC.MI": [],
- "MMM": [],
- "ABT": [],
+ "MMM": [
+  "SUP"
+ ],
+ "ABT": [
+  "SUP"
+ ],
  "ABBV": [],
  "ACN": [],
  "ALL": [
@@ -339,23 +343,22 @@
  "GOOG": [],
  "MO": [],
  "AMZN": [
-  "RES",
-  "SELL"
+  "SUP"
  ],
  "AEP": [
-  "RES"
+  "RES",
+  "SUP"
  ],
  "AXP": [
+  "RES",
   "SUP"
  ],
  "AIG": [
-  "RES",
-  "SELL",
   "SUP"
  ],
  "AMGN": [],
  "AAPL": [
-  "SUP"
+  "RES"
  ],
  "T": [
   "RES",
@@ -366,21 +369,21 @@
  "BAX": [
   "RES"
  ],
- "BRK-A": [
-  "WR_OB"
- ],
- "BRK-B": [
-  "WR_OB"
- ],
+ "BRK-A": [],
+ "BRK-B": [],
  "BMY": [
-  "SUP"
+  "RES"
  ],
  "COF": [],
  "CAT": [],
- "CVX": [],
+ "CVX": [
+  "RES",
+  "SELL",
+  "WR_OB"
+ ],
  "CSCO": [],
  "C": [
-  "SUP"
+  "RES"
  ],
  "KO": [],
  "CL": [
@@ -397,102 +400,90 @@
  ],
  "COST": [],
  "CVS": [],
- "DVN": [
-  "WR_OB_NEAR"
- ],
+ "DVN": [],
  "DOW": [
-  "RES"
+  "SUP"
  ],
  "EBAY": [
   "BUY",
+  "RES",
   "SUP",
-  "WR_OS"
+  "WR_OS_NEAR"
  ],
  "LLY": [
-  "SUP"
+  "RES"
  ],
- "EMR": [
-  "RES",
-  "SELL"
- ],
+ "EMR": [],
  "ERIC": [
+  "RES",
   "SUP"
  ],
  "EXC": [
-  "RES",
-  "SUP"
+  "RES"
  ],
  "FDX": [
   "SUP"
  ],
- "F": [
+ "F": [],
+ "GE": [
   "RES"
  ],
- "GE": [],
- "GD": [
-  "WR_OB_NEAR"
- ],
+ "GD": [],
  "GM": [],
  "GILD": [
   "SUP"
  ],
  "GS": [],
- "HPE": [
-  "RES",
-  "SELL"
- ],
+ "HPE": [],
  "HD": [
-  "RES",
-  "WR_OS"
+  "BUY",
+  "SUP",
+  "WR_OS_NEAR"
  ],
- "HON": [],
- "HPQ": [
+ "HON": [
   "RES"
  ],
+ "HPQ": [],
  "IBM": [],
  "INTC": [],
  "JNJ": [],
  "JPM": [
-  "SUP"
+  "RES"
  ],
  "LMT": [
-  "SUP",
-  "WR_OB"
+  "SUP"
  ],
- "LOW": [],
- "MA": [
-  "RES",
-  "SELL"
+ "LOW": [
+  "BUY",
+  "SUP"
  ],
+ "MA": [],
  "MCD": [],
  "MDT": [
-  "RES",
-  "SUP"
+  "RES"
  ],
  "MRK": [
   "RES"
  ],
- "MET": [
-  "RES"
- ],
+ "MET": [],
  "MSFT": [],
  "MDLZ": [
-  "RES"
+  "SUP"
  ],
  "MS": [],
  "NKE": [],
  "NSC": [],
  "ORCL": [],
- "PYPL": [],
- "PEP": [
+ "PYPL": [
   "SUP"
  ],
+ "PEP": [],
  "PFE": [
-  "SUP"
+  "RES"
  ],
  "PM": [
   "RES",
-  "SELL"
+  "SUP"
  ],
  "PG": [],
  "QCOM": [],
@@ -501,18 +492,15 @@
   "RES"
  ],
  "SO": [
-  "SUP"
- ],
- "SBUX": [
   "RES",
-  "SELL"
- ],
- "TGT": [
-  "BUY",
   "SUP"
+ ],
+ "SBUX": [],
+ "TGT": [
+  "RES"
  ],
  "TXN": [
-  "SUP"
+  "RES"
  ],
  "KHC": [
   "RES"
@@ -520,16 +508,14 @@
  "USB": [],
  "UNP": [],
  "UPS": [
+  "RES"
+ ],
+ "UNH": [
   "RES",
   "SELL"
  ],
- "UNH": [
-  "RES"
- ],
  "VZ": [],
- "V": [
-  "SUP"
- ],
+ "V": [],
  "WMT": [
   "SUP"
  ],
@@ -547,18 +533,18 @@
  ],
  "AZN.L": [],
  "DGE.L": [
-  "BUY",
-  "SUP"
+  "RES",
+  "WR_OS_NEAR"
  ],
  "GSK.L": [
-  "RES",
   "SUP"
  ],
  "HSBA.L": [
   "RES"
  ],
  "ULVR.L": [
-  "RES"
+  "RES",
+  "SUP"
  ],
  "SAN.MC": [
   "RES",
